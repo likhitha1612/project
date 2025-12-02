@@ -1,1 +1,1 @@
-# project
+Project generated strictly from PDF instructions only. No external data or assumptions used.
